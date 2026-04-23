@@ -50,34 +50,22 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars"}}
       title="Quality Roofing Solutions for Your Project"
-      description="Locally manufactured roof tiles designed for durability, style, and peace of mind. We offer a 15-year warranty on all products, trusted by contractors and builders for over a decade."
+      description="Locally manufactured roof tiles designed for durability, style, and peace of mind. We offer a 15-year warranty on all products to build trust with contractors and builders, setting the standard for quality across the industry."
       leftCarouselItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/contrasting-outdoor-texture-design_23-2149756549.jpg",          imageAlt: "Roofing Tile Factory"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/man-working-with-heavy-wooden-materials_23-2148976280.jpg",          imageAlt: "Roofing Tile Factory"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/man-sitting-roof_23-2148748778.jpg",          imageAlt: "Roofing Tile Factory"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/iron-steel-material-storage_1127-3261.jpg",          imageAlt: "Roofing Tile Factory"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/chinise-building_1417-1695.jpg",          imageAlt: "Roofing Tile Factory"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/tile-roof-house-home-textures_74190-9990.jpg",          imageAlt: "Roofing Tile Factory"},
+        { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Clzfc5T9XkAeqsXOHkNicslb8O/uploaded-1776976397673-sttpqqon.jpg", imageAlt: "Roofing Tile Factory" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/contrasting-outdoor-texture-design_23-2149756549.jpg", imageAlt: "Roofing Tile Factory" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/man-working-with-heavy-wooden-materials_23-2148976280.jpg", imageAlt: "Roofing Tile Factory" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/man-sitting-roof_23-2148748778.jpg", imageAlt: "Roofing Tile Factory" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/iron-steel-material-storage_1127-3261.jpg", imageAlt: "Roofing Tile Factory" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/chinise-building_1417-1695.jpg", imageAlt: "Roofing Tile Factory" },
       ]}
       rightCarouselItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/thai-style-gold-decoration-concept_53876-23418.jpg",          imageAlt: "Construction Site"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/low-view-man-working-roof-with-drill_23-2148748773.jpg",          imageAlt: "Construction Site"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/metallic-iron-textured-abstract-backdrop_23-2148139853.jpg",          imageAlt: "Construction Site"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/construction-worker-with-hard-hat-building-roof-house_23-2148748846.jpg",          imageAlt: "Construction Site"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-working-roof-with-hammer_23-2149343667.jpg",          imageAlt: "Construction Site"},
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/simple-gray-wooden-fence-background_23-2148262058.jpg",          imageAlt: "Construction Site"},
+        { imageSrc: "http://img.b2bpic.net/free-photo/thai-style-gold-decoration-concept_53876-23418.jpg", imageAlt: "Construction Site" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/low-view-man-working-roof-with-drill_23-2148748773.jpg", imageAlt: "Construction Site" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/metallic-iron-textured-abstract-backdrop_23-2148139853.jpg", imageAlt: "Construction Site" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/construction-worker-with-hard-hat-building-roof-house_23-2148748846.jpg", imageAlt: "Construction Site" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-working-roof-with-hammer_23-2149343667.jpg", imageAlt: "Construction Site" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/simple-gray-wooden-fence-background_23-2148262058.jpg", imageAlt: "Construction Site" },
       ]}
       buttons={[
         {
